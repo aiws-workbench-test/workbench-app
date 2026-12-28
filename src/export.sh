@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-here=$(cd "$(dirname "$0")/.." && pwd)
+here=$(CDPATH= cd "$(dirname "$0")/.." && pwd)
 format=${WORKBENCH_FORMAT:-cat}
 interface=$(cat "$here/API_VERSION")
 printf '# workbench-app %s\n' "$(cat "$here/VERSION")"
