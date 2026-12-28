@@ -8,8 +8,8 @@ cp VERSION API_VERSION samples/app.log "$tmp/"
 mkdir "$tmp/caller"
 cd "$tmp/caller"
 
-[ "$(cat ../API_VERSION)" = 3 ]
-for version in 3 17; do
+[ "$(cat ../API_VERSION)" = 4 ]
+for version in 4 17; do
   printf '%s\n' "$version" > ../API_VERSION
   WORKBENCH_FORMAT='tr a-z A-Z' sh "$PWD/../src/export.sh" ../app.log > actual
   {
