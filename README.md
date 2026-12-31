@@ -9,3 +9,5 @@ interface between them in `API_VERSION`: they work together only when the two ar
 | `sh .aiws/verify.sh` | the checks of this repository alone |
 | `sh .aiws/integration.sh` | the export through a checkout of `workbench-sdk` next to this one, in `../sdk` |
 | `sh build.sh OUT` | a release candidate in `OUT`; the same commit always gives the same bytes |
+
+Console 0.2.0 sync check.
